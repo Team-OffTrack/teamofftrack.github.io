@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team OffTrack | Breaking the Rails</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap');
+        
+        body {
+            font-family: 'Space+Grotesk', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #ff007a, #bc13fe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card-glow:hover {
+            box-shadow: 0 0 20px rgba(255, 0, 122, 0.2);
+            border-color: #ff007a;
+        }
+    </style>
+</head>
+<body class="selection:bg-pink-500 selection:text-white">
+
+    <nav class="flex justify-between items-center p-6 max-w-6xl mx-auto">
+        <div class="text-2xl font-bold tracking-tighter">
+            TEAM <span class="gradient-text">OFFTRACK</span>
+        </div>
+        <div class="space-x-6 hidden md:block text-sm uppercase tracking-widest">
+            <a href="#projects" class="hover:text-pink-500 transition">Projects</a>
+            <a href="#about" class="hover:text-pink-500 transition">About</a>
+            <a href="https://github.com/TeamOffTrack" class="bg-white text-black px-4 py-2 rounded-full font-bold hover:bg-pink-500 hover:text-white transition">GitHub</a>
+        </div>
+    </nav>
+
+    <header class="py-24 px-6 text-center max-w-4xl mx-auto">
+        <h1 class="text-6xl md:text-8xl font-bold mb-6">
+            不循常规，<br><span class="gradient-text">重塑路径</span>
+        </h1>
+        <p class="text-gray-400 text-lg md:text-xl mb-10 leading-relaxed">
+            我们是 Team OffTrack。一个专注于探索技术边界、拒绝平庸方案的开发者集体。
+            当别人在轨道上奔驰时，我们选择在荒野中开辟新路。
+        </p>
+        <div class="flex justify-center gap-4">
+            <a href="#projects" class="border border-gray-700 px-8 py-3 rounded-lg hover:bg-gray-800 transition">查看作品</a>
+        </div>
+    </header>
+
+    <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 flex items-center">
+            <span class="w-8 h-1 bg-pink-500 mr-4"></span> 精选项目
+        </h2>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-2xl card-glow transition duration-300">
+                <div class="text-pink-500 text-sm font-mono mb-4">// Project 01</div>
+                <h3 class="text-xl font-bold mb-3">Project Name</h3>
+                <p class="text-gray-400 text-sm mb-6">这是一个关于如何打破既定框架的开源工具，解决了传统工作流中的冗余问题。</p>
+                <div class="flex gap-2 text-xs font-mono text-gray-500">
+                    <span>#Rust</span> <span>#Wasm</span> <span>#Next.js</span>
+                </div>
+            </div>
+
+            <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-2xl card-glow transition duration-300">
+                <div class="text-pink-500 text-sm font-mono mb-4">// Project 02</div>
+                <h3 class="text-xl font-bold mb-3">Nebula Core</h3>
+                <p class="text-gray-400 text-sm mb-6">高性能分布式系统架构，专为处理不可预测的极端负载而设计。</p>
+                <div class="flex gap-2 text-xs font-mono text-gray-500">
+                    <span>#Go</span> <span>#gRPC</span> <span>#Docker</span>
+                </div>
+            </div>
+
+            <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-2xl card-glow transition duration-300">
+                <div class="text-pink-500 text-sm font-mono mb-4">// Project 03</div>
+                <h3 class="text-xl font-bold mb-3">Ghost UI</h3>
+                <p class="text-gray-400 text-sm mb-6">一套极简、无状态的 UI 组件库，为了极致的加载速度而生。</p>
+                <div class="flex gap-2 text-xs font-mono text-gray-500">
+                    <span>#TypeScript</span> <span>#Tailwind</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-zinc-950 border-y border-zinc-900">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <blockquote class="text-2xl md:text-3xl italic text-gray-300">
+                "The best way to predict the future is to build the wrong thing in the right way, then pivot."
+            </blockquote>
+            <p class="mt-6 text-pink-500 font-bold">— Team OffTrack Philosophy</p>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 text-center text-gray-600 text-sm">
+        <p>&copy; 2026 Team OffTrack. Built by explorers, for explorers.</p>
+        <div class="mt-4 flex justify-center space-x-4">
+            <a href="#" class="hover:text-white transition">GitHub</a>
+            <a href="#" class="hover:text-white transition">Twitter</a>
+            <a href="#" class="hover:text-white transition">Discord</a>
+        </div>
+    </footer>
+
+</body>
+</html>
